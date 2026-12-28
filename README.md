@@ -52,7 +52,6 @@ businesses:
 
 product_development:
   - Illmora by Muddarris
-  - Quran Mentor Global
 
 core_pillars:
   - Accounting
@@ -132,19 +131,6 @@ Areas of development:
 - Lesson Monitoring and Recordings
 - Administrative Dashboards
 - Subscription-Based SaaS Infrastructure
-
-## 4. Quran Mentor Global
-
-An independent Quran education marketplace project focused on connecting Quran teachers with students through a digital platform.
-
-Development interests:
-
-- Marketplace Architecture
-- Teacher and Student Dashboards
-- Admin Management
-- Payment Integration
-- Scheduling and Availability Systems
-- Platform Analytics
 
 ---
 
@@ -356,10 +342,6 @@ Currently pursuing professional development through:
 
 <a href="https://muddarris.com">
 <img src="https://img.shields.io/badge/Muddarris-14532D?style=for-the-badge&logo=bookstack&logoColor=white"/>
-</a>
-
-<a href="https://quranmentorglobal.com">
-<img src="https://img.shields.io/badge/Quran%20Mentor%20Global-111827?style=for-the-badge&logo=bookstack&logoColor=white"/>
 </a>
 
 <br/><br/>
