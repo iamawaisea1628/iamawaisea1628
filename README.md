@@ -86,7 +86,7 @@ Mission:
 
 ## 1. Accountax
 
-**Accounting • Taxation • Advisory • Finance • Analytics**
+**Accounting • Taxation • Advisory • Finance • Analytics • Fintech**
 
 Building a professional accounting, taxation, and business advisory firm with an initial focus on the UAE market and international growth ambitions.
 
